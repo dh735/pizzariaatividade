@@ -1,0 +1,36 @@
+body {
+  background-color: #1b1b1b;
+  color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+  color: #ffc107;
+}
+
+.card {
+  background-color: #242424;
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.2);
+}
+
+.card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: #ffc107;
+}
+
+.card-text {
+  color: #d3d3d3;
+}
